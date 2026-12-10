@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 app.get('/', (req, res) => {
     res.send(`
         <h1>Welcome to DevOps Internship Task 1!</h1>
-        <h1>Welcome to My Automated DevOps CI/CD Project!</h1>
+        <h2>My Automated DevOps CI/CD Project</h2>
         <h2>Node.js CI/CD Demo</h2>
         <p>Status: Running Successfully</p>
         <p>Technology: Node.js + Express</p>
