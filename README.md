@@ -1,11 +1,25 @@
-# DevOps Internship Task 1
+# Welcome to DevOps Internship Task 1!
 
-## Project Overview
+## My Automated DevOps CI/CD Project
 
-This project demonstrates automated CI/CD
-using GitHub Actions, Node.js and Docker.
+### Node.js CI/CD Demo
 
-## Technologies Used
+**Status:** Running Successfully
+
+**Technology:** Node.js + Express
+
+This project demonstrates automated CI/CD using GitHub Actions and Docker.
+
+### CI/CD Workflow
+
+1. Push code to GitHub.
+2. GitHub Actions triggers automatically.
+3. Install dependencies.
+4. Run tests.
+5. Build Docker image.
+6. Push image to Docker Hub.
+
+### Tools Used
 
 - Git
 - GitHub
@@ -14,50 +28,3 @@ using GitHub Actions, Node.js and Docker.
 - Express.js
 - Docker
 - Docker Hub
-
-## Application Features
-
-- Node.js web application
-- Express.js framework
-- Health check API
-- Automated application tests
-- Docker containerization
-
-## Application Endpoints
-
-Home:
-/
-
-Health Check:
-/health
-
-## Run Locally
-
-Install dependencies:
-
-npm install
-
-Run tests:
-
-npm test
-
-Start application:
-
-npm start
-
-## Docker Build
-
-docker build -t devops-internship-task-1:v1 .
-
-## Docker Run
-
-docker run -d -p 3000:3000 \
-devops-internship-task-1:v1
-
-## Docker Hub Image
-
-rahulguthi/devops-internship-task-1:v1
-
-## Author
-
-Rahul
