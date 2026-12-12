@@ -167,7 +167,7 @@ http://localhost:3000
 
 ### 3. Docker Image Build
 
-![Docker Build](https://github.com/rahulguthi033-tech/devops-internship-task-1/blob/main/screenshots/docker-hub-image.png)
+![Docker Build](https://github.com/rahulguthi033-tech/devops-internship-task-1/blob/main/screenshots/docker-image-build.png)
 
 ### 4. Docker Hub Image
 
